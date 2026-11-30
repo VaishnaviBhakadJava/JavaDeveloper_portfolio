@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vaishnavi Bhakad – Java Full Stack Developer</title>
+<meta name="description" content="Portfolio of Vaishnavi Bhakad, a Java Full Stack Developer from Hyderabad working with Spring Boot, Hibernate and REST APIs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="logo" href="#top">Vaishnavi Bhakad</a>
+      <div class="links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#training">Training</a><a href="#contact">Contact</a>
+        <button id="theme" type="button" aria-label="Switch colour theme">Dark</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero-bg"><div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="mono" aria-hidden="true">VB</div>
+      <h1>Vaishnavi Bhakad</h1>
+      <div class="role">Java Full Stack Developer</div>
+      <p>I build web applications with Java, Spring Boot and MySQL or Oracle. I like clean layers, readable code and APIs that behave the way their documentation says they will. Based in Hyderabad.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+        <a class="btn" href="assets/Vaishnavi_Bhakad_Java_Resume.pdf" download>Download resume</a>
+      </div>
+    </div>
+
+    <div class="req" aria-label="Sample API response describing me">
+      <div class="bar" role="group" aria-label="Application layers">
+        <button type="button" data-layer="controller" aria-pressed="true">Controller</button>
+        <button type="button" data-layer="service" aria-pressed="false">Service</button>
+        <button type="button" data-layer="repository" aria-pressed="false">Repository</button>
+      </div>
+      <pre><code><span class="k">GET</span> /api/developers/vaishnavi
+
+{
+  <span class="k">"name"</span>: <span class="s">"Vaishnavi Bhakad"</span>,
+  <span class="k">"role"</span>: <span class="s">"Java Full Stack Developer"</span>,
+  <span class="k">"stack"</span>: [<span class="s">"Spring Boot"</span>, <span class="s">"Hibernate"</span>,
+            <span class="s">"MySQL"</span>, <span class="s">"React"</span>],
+  <span class="k">"location"</span>: <span class="s">"Hyderabad"</span>,
+  <span class="k">"lookingFor"</span>: <span class="s">"Java developer roles"</span>
+}</code></pre>
+      <p id="layerNote">Controller: receives the request, checks it, and returns a clean JSON response. I test these endpoints in Postman.</p>
+    </div>
+  </div>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <div class="about">
+    <div>
+      <p>I recently finished my Bachelor of Computer Science and I’m training as a Java developer at Naresh I Technologies. Most of my time goes into Spring Boot, Hibernate and database work.</p>
+      <p>My first projects were Servlet and JSP applications with JDBC, which taught me why separating business logic from presentation matters. Now I apply the same thinking in a Controller, Service and Repository structure.</p>
+      <p>I work well in a team, ask questions early and enjoy tracing a bug back to its source.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Core Java and Advanced Java</b><span>OOPs, collections, exception handling, JDBC</span></li>
+      <li><b>Spring ecosystem</b><span>IoC, MVC, Boot, Mail APIs, Hibernate/JPA</span></li>
+      <li><b>Agile practice</b><span>Daily stand-ups and sprint planning during training</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="proj">
+    <div>
+      <h3>Inventory Management System</h3>
+      <div class="meta">Solo project</div>
+    </div>
+    <div>
+      <ul>
+        <li>Separate Admin and Customer modules, each with login authentication and session management.</li>
+        <li>Admins add, update, delete and view products. Customers register, log in, browse and purchase.</li>
+        <li>DAO-based architecture with JDBC keeps database code apart from presentation logic.</li>
+        <li>Tested and deployed on Apache Tomcat.</li>
+      </ul>
+      <ul class="chips"><li>Java</li><li>Servlets</li><li>JSP</li><li>JDBC</li><li>Oracle SQL</li><li>HTML</li><li>CSS</li><li>Tomcat</li></ul>
+      <a href="https://github.com/VaishnaviBhakadJava/inventory-management-system" rel="noopener">View on GitHub</a>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Hotel Management System</h3>
+      <div class="meta">Web application</div>
+    </div>
+    <div>
+      <ul>
+        <li>Customers can register, log in, book rooms and cancel bookings.</li>
+        <li>Food menu browsing with a cart for placing orders.</li>
+        <li>Code split into Bean, DAO and Servlet layers, with JDBC handling the database.</li>
+      </ul>
+      <ul class="chips"><li>Java</li><li>Servlets</li><li>JSP</li><li>JDBC</li><li>Oracle SQL</li><li>HTML</li><li>CSS</li><li>Tomcat</li></ul>
+      <a href="https://github.com/VaishnaviBhakadJava/hotel-management-system" rel="noopener">View on GitHub</a>
+    </div>
+  </article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd><span>Java</span><span>JavaScript</span></dd></div>
+    <div><dt>Backend</dt><dd><span>Spring Boot</span><span>Spring MVC</span><span>Hibernate</span><span>JPA</span></dd></div>
+    <div><dt>Databases</dt><dd><span>MySQL</span><span>Oracle</span></dd></div>
+    <div><dt>Frontend</dt><dd><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>React</span></dd></div>
+    <div><dt>Tools</dt><dd><span>IntelliJ IDEA</span><span>Eclipse</span><span>STS</span><span>VS Code</span><span>Maven</span><span>Git</span><span>GitHub</span><span>Apache Tomcat</span></dd></div>
+    <div><dt>Concepts</dt><dd><span>OOPs</span><span>Collections</span><span>Exception Handling</span><span>CRUD</span><span>REST APIs</span></dd></div>
+  </dl>
+</div></section>
+
+<section id="training"><div class="wrap">
+  <h2>Training and education</h2>
+  <div class="tl">
+    <h3>Naresh I Technologies</h3>
+    <p class="when">December 2025 to present</p>
+    <ul>
+      <li>Built backend features with Core Java, Spring Boot and Oracle in a Controller, Service, Repository structure.</li>
+      <li>Designed RESTful APIs for CRUD operations and business logic, and tested them with Postman.</li>
+      <li>Used Hibernate/JPA for entity mapping and queries.</li>
+      <li>Debugged and refactored existing code to make it more stable and easier to maintain.</li>
+      <li>Worked with senior developers in an Agile team, including daily stand-ups and sprint planning.</li>
+    </ul>
+  </div>
+  <div class="edu">
+    <div>
+      <h3>Bachelor of Computer Science</h3>
+      <p>Dr. Babasaheb Ambedkar Marathwada University, Sambhajinagar</p>
+      <p>May 2023 to June 2026 · <strong>82.07%</strong></p>
+    </div>
+    <div>
+      <h3>Higher Secondary Certificate</h3>
+      <p>MSS’s Ankushrao Tope College, Jalna</p>
+      <p>May 2021 to March 2022 · <strong>85.67%</strong></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="panel">
+    <h2>Let’s work together</h2>
+    <p>I’m looking for a Java developer role where I can keep learning and contribute from the first week. Send me a message and I’ll reply soon.</p>
+    <a class="mailbtn" href="https://mail.google.com/mail/u/0/?fs=1&to=vaishnavibhakad2918@gmail.com&tf=cm">Email me</a>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/vaishnavi-bhakad-1a50093a5/" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/VaishnaviBhakadJava" rel="noopener">GitHub</a></li>
+      <li>Hyderabad, Telangana</li>
+    </ul>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Vaishnavi Bhakad</div></footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
