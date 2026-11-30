@@ -11,3 +11,4 @@ Folder layout:
   css/style.css  all styling
   js/script.js   layer buttons and dark/light toggle
   assets/        resume PDF
+Portfolio website deployment setup.
